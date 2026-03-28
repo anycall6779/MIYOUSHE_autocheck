@@ -1,0 +1,17 @@
+{
+    "cookie": "",
+    "games": {
+        "honkai_starrail": true,
+        "genshin_impact": true,
+        "zenless_zone_zero": true,
+        "honkai_impact_3rd": true,
+        "honkai_gakuen2": true,
+        "tears_of_themis": true
+    },
+    "settings": {
+        "check_time": "00:10",
+        "retry_count": 3,
+        "retry_delay_seconds": 60,
+        "language": "zh-cn"
+    }
+}
